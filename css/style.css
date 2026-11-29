@@ -184,22 +184,22 @@ button {
 .logo-frame {
   width: 38px;
   height: 38px;
-  border-radius: 10px;
-  background: var(--navy);
+  border-radius: 0;
+  background: transparent;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
   flex-shrink: 0;
-  border: 1px solid rgba(30, 27, 75, 0.12);
+  border: none;
 }
 
 .logo-img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  padding: 3px;
-  background: #FFFFFF;
+  padding: 0;
+  background: transparent;
 }
 
 .logo-frame.is-fallback {
